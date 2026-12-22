@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade da COTHA</title>
+  <style>
+    :root {
+      --bg: #f8f9fa;
+      --surface: #ffffff;
+      --surface2: #f1f3f5;
+      --border: #dee2e6;
+      --text: #212529;
+      --text-muted: #5c636a;
+      --accent: #28a745;
+      --accent-dark: #1e7e34;
+      --accent-light: #e8f5ee;
+      --accent-border: #c3e6cb;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    .container { max-width: 780px; margin: 0 auto; padding: 32px 20px 60px; }
+
+    .header {
+      padding: 28px 24px 20px;
+      margin-bottom: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--accent);
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(37, 82, 67, 0.08);
+    }
+
+    .header-logo { font-size: 22px; font-weight: 800; color: var(--accent-dark); letter-spacing: 0.5px; }
+    .header-sub { font-size: 13px; color: var(--text-muted); }
+    h1 { font-size: 17px; margin-top: 10px; }
+    .header-date { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 14px;
+      color: var(--accent-dark);
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p { margin-bottom: 10px; line-height: 1.7; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 0 0 10px 18px; line-height: 1.8; }
+    ul:last-child { margin-bottom: 0; }
+    a { color: var(--accent-dark); }
+
+    .callout {
+      margin-top: 14px;
+      padding: 14px 16px;
+      background: var(--accent-light);
+      border: 1px solid var(--accent-border);
+      border-radius: 8px;
+      color: #155724;
+    }
+
+    .table-scroll { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { padding: 9px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+    th { background: var(--surface2); color: var(--text-muted); font-size: 12px; }
+    tr:last-child td { border-bottom: none; }
+
+    .english { margin-top: 48px; }
+
+    @media (max-width: 600px) {
+      .container { padding: 16px 12px 40px; }
+      .section { padding: 16px; }
+      th, td { padding: 7px 8px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <main>
+      <div class="header">
+        <div class="header-logo">COTHA</div>
+        <div class="header-sub">Controle, Organização e Triagem de Honorários e Alvarás</div>
+        <h1>Política de Privacidade</h1>
+        <div class="header-date">Última atualização: 22 de dezembro de 2026 · <a href="#english" lang="en">English version</a></div>
+      </div>
+
+      <section class="section">
+        <h2>O que é a COTHA</h2>
+        <p>
+          A COTHA é uma extensão do Google Chrome que consulta alvarás eletrônicos no eproc do 1º grau do Tribunal de
+          Justiça do Estado do Rio Grande do Sul. Ela mostra em nome de quem cada alvará saiu, o valor e se foi
+          resgatado. Foi feita para a equipe da CECOF, que cobra os honorários de sucumbência da Defensoria Pública do
+          Estado do Rio Grande do Sul.
+        </p>
+        <p>
+          É uma ferramenta não oficial e sem fim comercial, desenvolvida de forma independente por Felipe Drummond.
+          Não é um sistema da Defensoria Pública nem do Tribunal de Justiça.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Quais dados ela lê e onde eles ficam</h2>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr><th scope="col">Dado</th><th scope="col">De onde vem</th><th scope="col">Onde fica e até quando</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Número do processo</td>
+                <td>Da lista que você cola ou da planilha que você solta no painel, e das páginas do Portal da Defensoria e do CECOF Web</td>
+                <td>No seu navegador, junto com o resultado da consulta</td>
+              </tr>
+              <tr>
+                <td>Dados do alvará: nome e CPF ou CNPJ de quem recebe, banco, agência e conta, valor, datas, situação e juiz indicado</td>
+                <td>Do eproc, com a sessão que você mesmo abriu, só dos processos que você mandou consultar</td>
+                <td>No seu navegador, até você clicar em Limpar, começar outra lista ou remover a extensão</td>
+              </tr>
+              <tr>
+                <td>Resumo ao lado do número do processo: nome de quem recebe, valor, datas e situação, sem CPF e sem conta</td>
+                <td>Da mesma consulta</td>
+                <td>Na memória do navegador, até o Chrome fechar</td>
+              </tr>
+              <tr>
+                <td>Planilha de Excel com os resultados</td>
+                <td>Gerada quando você clica em baixar</td>
+                <td>No seu computador, sob a sua guarda</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="callout"><strong>Senha:</strong> a COTHA não pede, não vê e não guarda a sua senha do eproc.</p>
+      </section>
+
+      <section class="section">
+        <h2>Para que os dados servem</h2>
+        <p>
+          Só para mostrar a você o resultado da consulta, na tela e na planilha. Não há publicidade, venda de dados,
+          análise de perfil nem estatística de uso.
+        </p>
+        <p>A COTHA apenas consulta. Ela não expede, não assina, não altera e não cancela alvará.</p>
+      </section>
+
+      <section class="section">
+        <h2>Com quem os dados são compartilhados</h2>
+        <p>
+          Com ninguém. A COTHA não tem servidor próprio e não envia dado ao desenvolvedor nem a terceiros. As consultas
+          vão só ao próprio eproc, que recebe o número do processo consultado. O Portal da Defensoria e o CECOF Web não
+          recebem nada.
+        </p>
+        <p>
+          O uso das informações segue a Política de Dados do Usuário da Chrome Web Store, inclusive os requisitos de uso
+          limitado (<span lang="en">Limited Use</span>).
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Como apagar os dados e exercer os seus direitos</h2>
+        <ul>
+          <li>Clique em <strong>Limpar</strong>, no painel, para apagar a lista e os resultados.</li>
+          <li>Feche o Chrome para apagar os resumos mostrados no Portal e no CECOF Web.</li>
+          <li>Remova a extensão para apagar tudo o que ela guardou no navegador.</li>
+        </ul>
+        <p>
+          O desenvolvedor não tem acesso aos dados, que ficam só no computador de quem usa. Para dúvidas ou pedidos com
+          base na Lei Geral de Proteção de Dados (Lei nº 13.709/2018), escreva para os contatos abaixo.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Mudanças nesta política</h2>
+        <p>
+          Se a COTHA passar a ler outro dado ou a usá-lo de outro modo, esta página muda junto, com a data nova no alto,
+          e a própria extensão avisa.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Responsável e contato</h2>
+        <p>
+          <strong>Felipe Drummond</strong>, desenvolvedor<br>
+          <a href="mailto:felipe-drummond@defensoria.rs.def.br">felipe-drummond@defensoria.rs.def.br</a><br>
+          <a href="mailto:portalwithlasers@defensoria.rs.def.br">portalwithlasers@defensoria.rs.def.br</a>
+        </p>
+      </section>
+    </main>
+
+    <section id="english" class="section english" lang="en">
+      <h2>Privacy Policy (English)</h2>
+      <p>
+        COTHA is an unofficial, non-commercial Chrome extension, independently developed by Felipe Drummond. It looks up
+        electronic payment orders ("alvarás eletrônicos") on eproc, the case system of the Court of Justice of Rio Grande
+        do Sul, Brazil, for the team that collects the attorney's fees owed to the state Public Defender's Office.
+      </p>
+      <ul>
+        <li>
+          <strong>What it reads:</strong> case numbers that you provide or that appear on the institution's own case portal
+          and fee-collection system, and, for the cases you look up, the payment order data: payee name, taxpayer number,
+          bank, branch and account, amount, dates, status and appointed judge.
+        </li>
+        <li>
+          <strong>Where it is kept:</strong> only in your browser, until you click Limpar (Clear), start another list or
+          remove the extension. The summary shown next to each case number has no taxpayer number or bank account, and is
+          erased when Chrome closes. Spreadsheets you download stay on your computer.
+        </li>
+        <li><strong>How it is used:</strong> only to show you the result of the lookup. No ads, profiling or analytics.</li>
+        <li>
+          <strong>Who it is shared with:</strong> no one. The extension has no server. Requests go only to eproc itself,
+          which receives the case number.
+        </li>
+        <li><strong>Password:</strong> it never asks for, sees or stores your password.</li>
+      </ul>
+      <p>
+        The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the
+        Limited Use requirements.
+      </p>
+      <p>
+        Contact: <a href="mailto:felipe-drummond@defensoria.rs.def.br">felipe-drummond@defensoria.rs.def.br</a> and
+        <a href="mailto:portalwithlasers@defensoria.rs.def.br">portalwithlasers@defensoria.rs.def.br</a>
+      </p>
+    </section>
+  </div>
+</body>
+</html>
